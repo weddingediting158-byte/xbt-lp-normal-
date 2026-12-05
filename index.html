@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XBT (Xpert Bug Trader) | Official Telegram Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '3323563241368020');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=3323563241368020&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-font-smoothing: antialiased; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background-color: #09090b;
+            background-image:
+                radial-gradient(circle at 50% -10%, rgba(244, 63, 94, 0.22), transparent 55%),
+                linear-gradient(180deg, #09090b 0%, #120b10 100%);
+            color: #f4f4f5;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px 14px;
+        }
+        .wrapper {
+            max-width: 420px;
+            width: 100%;
+            background: #111115;
+            border: 1px solid rgba(244, 63, 94, 0.25);
+            border-radius: 24px;
+            padding: 24px 20px 20px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+        }
+        .header-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 18px;
+            text-align: left;
+        }
+        .logo-frame {
+            width: 74px;
+            height: 74px;
+            border-radius: 18px;
+            padding: 2.5px;
+            background: linear-gradient(135deg, #fb7185 0%, #e11d48 100%);
+            flex-shrink: 0;
+            box-shadow: 0 8px 22px rgba(225, 29, 72, 0.35);
+        }
+        .logo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 15.5px;
+            display: block;
+            border: 2px solid #111115;
+        }
+        .brand-info { flex: 1; }
+        .status-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 10.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #fb7185;
+            background: rgba(244, 63, 94, 0.12);
+            border: 1px solid rgba(244, 63, 94, 0.3);
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 6px;
+        }
+        .dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #f43f5e;
+            box-shadow: 0 0 8px #f43f5e;
+            animation: pulse 1.3s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+        .brand-name {
+            font-family: 'Syne', sans-serif;
+            font-size: 22px;
+            font-weight: 800;
+            line-height: 1.15;
+            color: #ffffff;
+        }
+        .brand-sub {
+            font-size: 12.5px;
+            color: #a1a1aa;
+            margin-top: 2px;
+        }
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin-bottom: 18px;
+        }
+        .stat {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 12px;
+            padding: 10px 6px;
+            text-align: center;
+        }
+        .stat strong {
+            display: block;
+            font-family: 'Syne', sans-serif;
+            font-size: 16px;
+            color: #fb7185;
+        }
+        .stat span {
+            font-size: 10.5px;
+            color: #a1a1aa;
+            font-weight: 500;
+        }
+        .cta-btn {
+            width: 100%;
+            padding: 16px 18px;
+            border: none;
+            border-radius: 14px;
+            background: linear-gradient(135deg, #f43f5e 0%, #be123c 100%);
+            color: #ffffff;
+            font-family: 'Syne', sans-serif;
+            font-size: 15.5px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            cursor: pointer;
+            box-shadow: 0 12px 28px rgba(225, 29, 72, 0.42);
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+            margin-bottom: 20px;
+        }
+        .cta-btn:hover { box-shadow: 0 14px 34px rgba(244, 63, 94, 0.55); }
+        .cta-btn:active { transform: scale(0.97); }
+        .cta-btn:disabled { opacity: 0.75; cursor: wait; }
+        .cta-btn svg { width: 20px; height: 20px; fill: #ffffff; flex-shrink: 0; }
+
+        .section-label {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #71717a;
+            margin-bottom: 10px;
+        }
+        .points {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 18px;
+        }
+        .point {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 11px 12px;
+            border-radius: 12px;
+            background: #18181d;
+            border-left: 3px solid #f43f5e;
+        }
+        .num {
+            font-family: 'Syne', sans-serif;
+            font-size: 13px;
+            font-weight: 800;
+            color: #fb7185;
+            background: rgba(244, 63, 94, 0.12);
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .point-text {
+            font-size: 13px;
+            font-weight: 500;
+            color: #e4e4e7;
+            line-height: 1.3;
+        }
+        .disclaimer {
+            font-size: 10px;
+            color: #71717a;
+            line-height: 1.5;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+            padding-top: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="header-row">
+            <div class="logo-frame">
+                <img src="https://www.image2url.com/r2/default/images/1796185065891-ae9c23ec-6c5a-4645-8387-d11e1068ebe4.jpg" alt="XBT Logo">
+            </div>
+            <div class="brand-info">
+                <div class="status-tag"><span class="dot"></span> Live Signals Active</div>
+                <h1 class="brand-name">XBT (Xpert Bug Trader)</h1>
+                <p class="brand-sub">Official Trading &amp; Bug Session Hub</p>
+            </div>
+        </div>
+
+        <div class="stats-bar">
+            <div class="stat"><strong>FREE</strong><span>Channel Access</span></div>
+            <div class="stat"><strong>DAILY</strong><span>Bug Sessions</span></div>
+            <div class="stat"><strong>VIP</strong><span>Recovery Plan</span></div>
+        </div>
+
+        <button id="join-btn" class="cta-btn" type="button">
+            <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+            <span id="btn-text">Join Telegram Channel</span>
+        </button>
+
+        <div class="section-label">What You Get Inside XBT</div>
+        <div class="points">
+            <div class="point">
+                <div class="num">01</div>
+                <div class="point-text">Daily Live OTC Bug &amp; Sureshot Sessions</div>
+            </div>
+            <div class="point">
+                <div class="num">02</div>
+                <div class="point-text">High-Accuracy Automated Trading Signals</div>
+            </div>
+            <div class="point">
+                <div class="num">03</div>
+                <div class="point-text">Exclusive VIP Compounding Sessions</div>
+            </div>
+            <div class="point">
+                <div class="num">04</div>
+                <div class="point-text">Step-by-Step Loss Recovery Guidance</div>
+            </div>
+        </div>
+
+        <div class="disclaimer">
+            <p><strong>Disclaimer:</strong> This site is not a part of Facebook or Meta Platforms, Inc. Not endorsed by Meta in any way.</p>
+            <p style="margin-top: 4px;">Trading involves financial risk. Educational &amp; community purpose only.</p>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const CHANNEL_URL = 'https://t.me/+IylOjB7zxow3NjY1';
+            const btn = document.getElementById('join-btn');
+            const btnText = document.getElementById('btn-text');
+            let clicked = false;
+
+            btn.addEventListener('click', function () {
+                if (clicked) return;
+                clicked = true;
+                btn.disabled = true;
+                btnText.textContent = 'Opening Telegram...';
+
+                if (typeof window.fbq === 'function') {
+                    window.fbq('track', 'Subscribe');
+                }
+
+                setTimeout(function () {
+                    window.location.href = CHANNEL_URL;
+                }, 300);
+            });
+        })();
+    </script>
+
+</body>
+</html>
