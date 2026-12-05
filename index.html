@@ -143,6 +143,7 @@
             border-radius: 14px;
             background: linear-gradient(135deg, #f43f5e 0%, #be123c 100%);
             color: #ffffff;
+            text-decoration: none;
             font-family: 'Syne', sans-serif;
             font-size: 15.5px;
             font-weight: 800;
@@ -159,7 +160,6 @@
         }
         .cta-btn:hover { box-shadow: 0 14px 34px rgba(244, 63, 94, 0.55); }
         .cta-btn:active { transform: scale(0.97); }
-        .cta-btn:disabled { opacity: 0.75; cursor: wait; }
         .cta-btn svg { width: 20px; height: 20px; fill: #ffffff; flex-shrink: 0; }
 
         .section-label {
@@ -235,10 +235,10 @@
             <div class="stat"><strong>VIP</strong><span>Recovery Plan</span></div>
         </div>
 
-        <button id="join-btn" class="cta-btn" type="button">
+        <a id="join-btn" class="cta-btn" href="https://t.me/+IylOjB7zxow3NjY1">
             <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
             <span id="btn-text">Join Telegram Channel</span>
-        </button>
+        </a>
 
         <div class="section-label">What You Get Inside XBT</div>
         <div class="points">
@@ -268,24 +268,14 @@
 
     <script>
         (function () {
-            const CHANNEL_URL = 'https://t.me/+IylOjB7zxow3NjY1';
             const btn = document.getElementById('join-btn');
-            const btnText = document.getElementById('btn-text');
-            let clicked = false;
+            let fired = false;
 
             btn.addEventListener('click', function () {
-                if (clicked) return;
-                clicked = true;
-                btn.disabled = true;
-                btnText.textContent = 'Opening Telegram...';
-
-                if (typeof window.fbq === 'function') {
+                if (!fired && typeof window.fbq === 'function') {
+                    fired = true;
                     window.fbq('track', 'Subscribe');
                 }
-
-                setTimeout(function () {
-                    window.location.href = CHANNEL_URL;
-                }, 300);
             });
         })();
     </script>
